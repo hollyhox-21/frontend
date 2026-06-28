@@ -42,6 +42,6 @@ youtalk-blog/
 Откройте `index.html` в браузере или поднимите статический сервер:
 
 ```bash
-python3 -m http.server 8000 --directory youtalk-blog
+go run main.go
 # затем http://localhost:8000
 ```
